@@ -405,7 +405,7 @@ const pages = { p1: $('#p1'), p2: $('#p2'), p3: $('#p3') };
 
 /* ---------- 第 1 页：不愿意 ---------- */
 const noBtn = $('#no'), yesBtn = $('#yes'), taunt = $('#taunt');
-const TAUNTS = ['手滑了吧？','再想想～','这个按钮今晚请假了','你确定？烟花都买好了','哎呀，又没点到','它说它不想上班','倒数都开始了，别闹','再点一下试试？'];
+const TAUNTS = ['手滑了吧？','再想想～','这个按钮今年请假了','你确定？烟花都买好了','哎呀，又没点到','它说它不想上班','倒数都开始了，别闹','再点一下试试？'];
 const FLIP_AT = 7; // 第 7 次躲开后反转
 let dodges = 0, flipped = false, accepted = false, lastDodge = 0, scale = 1;
 
@@ -517,7 +517,7 @@ const ROLES = [
   {id:'lover', ico:'🕯️', nm:'对象', ds:'名正言顺那一种'},
   {id:'friend', ico:'⭐', nm:'好朋友', ds:'纯纯的好朋友'},
   {id:'food', ico:'🍜', nm:'饭搭子', ds:'跨年也要吃好'},
-  {id:'photo', ico:'📷', nm:'专属摄影师', ds:'负责记录今晚'},
+  {id:'photo', ico:'📷', nm:'专属摄影师', ds:'负责记录今年最后一晚'},
   {id:'count', ico:'⏱️', nm:'倒数搭档', ds:'负责喊 3、2、1'},
   {id:'stranger', ico:'🎭', nm:'神秘路人', ds:'路过，顺便跨个年'},
   {id:'think', ico:'🤔', nm:'我再想想', ds:'给你 10 秒，够了吧', think:true},
@@ -574,11 +574,11 @@ async function openEgg(role){
     finalRole = '请我吃夜宵的好朋友';
     done();
   } else if (role.id === 'food'){
-    line('饭搭子收到！先看一下今晚的夜宵账单 👇');
+    line('饭搭子收到！先看一下今年的跨年夜宵账单 👇');
     const bill = line('<div class="bill"><div><span>江边烤串 × 20</span><span>¥200</span></div><div><span>跨年限定奶茶 × 2</span><span>¥58</span></div><div><span>零点烟花套餐</span><span>¥1,314</span></div><div><span>陪你跨年服务费</span><span>¥520</span></div><div class="tot"><span>合计</span><span id="tot">¥2,092</span></div></div>');
     await sleep(1800); if(!alive()) return;
     bill.querySelector('#tot').innerHTML = '<s>¥2,092</s>';
-    line('本单已由<span class="twist">今晚的我</span>买单 🧾', 'twist');
+    line('本单已由<span class="twist">今年的我</span>买单 🧾', 'twist');
     line('你只需要负责：准时到，然后多吃点。', 'small');
     done();
   } else if (role.id === 'photo'){
