@@ -149,7 +149,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 <section class="page on" id="p1">
   <div class="invite">
     <div class="stamp">跨 年 邀 请 函</div>
-    <h1 id="q1">今晚，你愿意<br><em>陪我跨年</em>吗？</h1>
+    <h1 id="q1">今年，你愿意<br><em>陪我跨年</em>吗？</h1>
     <p class="sub" id="sub1">2026 的最后一晚，想和你一起过</p>
     <div class="btnrow" id="btnrow">
       <button class="btn-yes press" id="yes">愿意 ✨</button>
@@ -219,7 +219,7 @@ const clean = s => (s||'').replace(/[<>&"']/g,'').trim().slice(0,12);
 const FROM = clean(params.get('from')) || '我';
 const TO = clean(params.get('to')) || '你';
 $('#from1').textContent = FROM;
-if (TO !== '你') $('#q1').innerHTML = TO + '，今晚你愿意<br><em>陪我跨年</em>吗？';
+if (TO !== '你') $('#q1').innerHTML = TO + '，今年你愿意<br><em>陪我跨年</em>吗？';
 $('#fTo').textContent = '致 ' + TO;
 $('#fFrom').textContent = '—— ' + FROM;
 
